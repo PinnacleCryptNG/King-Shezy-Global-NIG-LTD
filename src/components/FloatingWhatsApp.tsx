@@ -16,15 +16,15 @@ export const FloatingWhatsApp: React.FC = () => {
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-40">
+    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40">
       {/* Expanded Quick Chat Card */}
       {isOpen && (
-        <div className="mb-3 w-80 sm:w-92 rounded-2xl bg-white shadow-2xl border border-slate-200 overflow-hidden animate-in fade-in slide-in-from-bottom-3 duration-200">
+        <div className="mb-3 w-[calc(100vw-2rem)] max-w-xs sm:max-w-sm rounded-2xl bg-white shadow-2xl border border-slate-200 overflow-hidden animate-in fade-in slide-in-from-bottom-3 duration-200 text-left">
           
           {/* Header */}
           <div className="bg-[#0B2545] p-4 text-white flex items-center justify-between border-b border-blue-900">
             <div className="flex items-center gap-3">
-              <LogoEmblem size={32} variant="master" />
+              <LogoEmblem size={28} variant="master" />
               <div>
                 <div className="font-bold text-sm leading-tight">King Shezy Global</div>
                 <div className="text-[11px] text-slate-300">
@@ -44,11 +44,11 @@ export const FloatingWhatsApp: React.FC = () => {
           {/* Body */}
           <div className="p-4 bg-slate-50 space-y-3">
             <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-2xs text-xs text-slate-700 space-y-1">
-              <p className="font-semibold text-slate-900">
-                King Shezy Global Official Channel
+              <p className="font-bold text-slate-900">
+                Direct WhatsApp Channel
               </p>
-              <p>
-                Have a question regarding snacks, events, agriculture, or garment care? Connect directly with our team.
+              <p className="text-slate-600">
+                Ask about chips orders, event tickets, grains supply, or laundry bookings.
               </p>
             </div>
 
@@ -58,15 +58,15 @@ export const FloatingWhatsApp: React.FC = () => {
                 type="text"
                 value={quickText}
                 onChange={(e) => setQuickText(e.target.value)}
-                placeholder="Type your inquiry..."
-                className="flex-1 px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0B2545]"
+                placeholder="Type your message..."
+                className="flex-1 px-3 py-2.5 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0B2545]"
                 onKeyDown={(e) => {
                   if (e.key === 'Enter') handleStartChat();
                 }}
               />
               <button
                 onClick={() => handleStartChat()}
-                className="px-3 py-2 rounded-xl bg-[#0B2545] hover:bg-[#07192F] text-white transition-colors cursor-pointer shrink-0 flex items-center gap-1 text-xs font-bold"
+                className="px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white transition-all active:scale-95 cursor-pointer shrink-0 flex items-center gap-1.5 text-xs font-bold"
               >
                 <span>Send</span>
                 <Send className="w-3 h-3" />
@@ -75,8 +75,8 @@ export const FloatingWhatsApp: React.FC = () => {
 
           </div>
 
-          <div className="px-4 py-2 bg-slate-100 border-t border-slate-200 text-[10px] text-center text-slate-500">
-            Direct WhatsApp (+234 901 131 4124)
+          <div className="px-4 py-2 bg-slate-100 border-t border-slate-200 text-[10px] text-center text-slate-500 font-medium">
+            Direct WhatsApp: +234 901 131 4124
           </div>
 
         </div>
@@ -86,7 +86,7 @@ export const FloatingWhatsApp: React.FC = () => {
       <button
         id="floating-whatsapp-btn"
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center justify-center p-3.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-full shadow-lg hover:shadow-xl transition-all active:scale-95 cursor-pointer border-2 border-white"
+        className="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-emerald-600 hover:bg-emerald-700 text-white rounded-full shadow-lg hover:shadow-xl transition-all active:scale-95 cursor-pointer border-2 border-white"
         aria-label="Open WhatsApp conversation"
         title="Chat on WhatsApp"
       >

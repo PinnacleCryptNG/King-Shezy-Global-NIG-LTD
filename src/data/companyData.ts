@@ -12,7 +12,7 @@ export const logoAsset = logoImg;
 export const companyData: CompanyInfo = {
   name: "KING SHEZY",
   registeredName: "KING SHEZY GLOBAL NIG LTD",
-  tagline: "Quality Snacks, Events, Farm Produce & Laundry.",
+  tagline: "Quality Snacks, Events, Farm Produce & Laundry",
   established: 2020,
   location: {
     address: "GR 15 Tafoki Close, Kabala West",
@@ -36,27 +36,27 @@ export const companyData: CompanyInfo = {
       url: "https://www.tiktok.com/@kingshezy_global_ltd",
     },
   },
-  mission: "To provide quality everyday snacks, memorable events, fresh farm produce, and dependable laundry care at fair, honest prices.",
-  vision: "To be a household name across Kaduna and Nigeria, known for reliable service, good food, and honest business relationships.",
-  aboutStory: "King Shezy Global started in Kaduna in 2020 with a simple goal: provide dependable everyday services that families, shop owners, and businesses can count on. We run four specialized businesses under one roof — King Shezy Chips, King Shezy Entertainment, King Shezy Agro, and King Shezy Laundry. One call or WhatsApp message connects you directly with our team.",
-  brandStatement: "Whether you need tasty snacks for your store, tickets for our next event, farm grains in bulk, or clean clothes delivered to your doorstep, King Shezy has you covered."
+  mission: "To provide quality snacks, memorable events, clean farm produce, and dependable laundry care at fair, honest prices.",
+  vision: "To be Kaduna’s most reliable provider of everyday goods and services.",
+  aboutStory: "Founded in Kaduna in 2020, King Shezy brings four trusted everyday businesses under one roof: crispy plantain chips, live entertainment, bulk farm produce, and professional laundry care.",
+  brandStatement: "We are committed to consistent quality, honest Nigerian prices, and fast customer service."
 };
 
 export const businessSectors: BusinessSector[] = [
   {
     id: "food-beverages",
     name: "King Shezy Chips",
-    shortName: "Snacks & Chips",
+    shortName: "Food & Snacks",
     tagline: "Crispy Sweet & Salted Plantain Chips",
-    description: "Freshly made, crispy plantain and potato chips packaged for quick snacking, retail shops, and wholesale distributors across Nigeria.",
+    description: "Crunchy sweet and salted plantain chips, fresh-sealed for retail shops and wholesale distributors across Nigeria.",
     image: chipsImg,
     accentColor: "from-amber-600 to-amber-700",
-    badge: "King Shezy Chips",
+    badge: "Food & Snacks",
     productsAndServices: [
       "Sweet Plantain Chips (Retail & Wholesale)",
       "Salted Plantain Chips (Crispy & Fresh)",
-      "Bulk Supply for Supermarkets & Corner Shops",
-      "Event & Party Pack Distribution"
+      "Bulk Supply for Supermarkets & Shops",
+      "Event & Party Snack Packs"
     ],
     keyFeatures: [
       "100% Quality Nigerian Plantains",
@@ -64,14 +64,14 @@ export const businessSectors: BusinessSector[] = [
       "Wholesale & Retail Friendly",
       "Fast Delivery to Retailers"
     ],
-    whatsappMessage: "Hello King Shezy, I would like to order King Shezy Chips in bulk/retail."
+    whatsappMessage: "Hello King Shezy, I would like to order King Shezy Chips."
   },
   {
     id: "entertainment",
     name: "King Shezy Entertainment",
     shortName: "Events & Shows",
-    tagline: "Memorable Parties, Shows & Stage Production",
-    description: "Organizing popular community events, signature All-White parties, talent showcases, sound management, and artist bookings in Kaduna and beyond.",
+    tagline: "Parties, Shows & Event Production",
+    description: "Signature All-White parties, live concerts, talent showcases, sound production, and artist bookings in Kaduna.",
     image: entertainmentImg,
     accentColor: "from-blue-600 to-indigo-700",
     badge: "Events & Media",
@@ -79,7 +79,7 @@ export const businessSectors: BusinessSector[] = [
       "Signature All-White Parties & Concerts",
       "Event Planning, Stage & Sound Setup",
       "Talent Scouting & Youth Showcases",
-      "Artist Management & Show Bookings"
+      "Artist Management & Bookings"
     ],
     keyFeatures: [
       "Professional Sound & Lighting",
@@ -93,17 +93,16 @@ export const businessSectors: BusinessSector[] = [
     id: "agro-solutions",
     name: "King Shezy Agro",
     shortName: "Farm & Produce",
-    tagline: "Grains, Staple Crops, Poultry & Fish Farming",
-    description: "Supplying clean maize, grains, and farm produce directly from the farm to markets, plus poultry, fish farming, and practical farm management.",
+    tagline: "Grains, Poultry & Fish Farming",
+    description: "Clean maize, grains, healthy poultry, and fresh fish supplied directly from Kaduna farms at honest prices.",
     image: agroImg,
     accentColor: "from-emerald-600 to-green-700",
-    badge: "Agro & Farming",
+    badge: "Farm & Produce",
     productsAndServices: [
       "Maize & Quality Staple Grains Supply",
       "Direct Farm-to-Market Produce Delivery",
       "Poultry Farming (Eggs & Broilers)",
-      "Fish Farming & Fingerlings Supply",
-      "Practical Farming & Soil Guidance"
+      "Fish Farming & Fingerlings Supply"
     ],
     keyFeatures: [
       "Clean, Well-Graded Grains",
@@ -111,23 +110,22 @@ export const businessSectors: BusinessSector[] = [
       "Healthy Poultry & Fish",
       "Reliable Supply in Bulk"
     ],
-    whatsappMessage: "Hello King Shezy, I am reaching out to buy farm produce/grains."
+    whatsappMessage: "Hello King Shezy, I am reaching out to buy farm produce and grains."
   },
   {
     id: "laundry-care",
     name: "King Shezy Laundry",
-    shortName: "Laundry & Cleaning",
-    tagline: "Fast Wash, Dry Cleaning & Home Pickup",
-    description: "Professional garment washing, dry cleaning, and crisp steam pressing with fast turnaround and home/office pickup across Kaduna.",
+    shortName: "Laundry & Garment Care",
+    tagline: "Washing, Dry Cleaning & Home Pickup",
+    description: "Professional washing, dry cleaning, and steam pressing with fast turnaround and home pickup across Kaduna.",
     image: laundryImg,
     accentColor: "from-cyan-600 to-blue-700",
-    badge: "Laundry & Press",
+    badge: "Laundry & Care",
     productsAndServices: [
       "Daily Clothes Wash & Fold",
       "Professional Dry Cleaning",
       "Crisp Steam Pressing & Ironing",
-      "Home & Office Pickup & Delivery",
-      "Delicate Fabric & Traditional Wear Care"
+      "Home & Office Pickup & Delivery"
     ],
     keyFeatures: [
       "Safe, Fabric-Friendly Detergents",

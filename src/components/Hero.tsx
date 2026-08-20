@@ -11,7 +11,7 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="hero"
-      className="relative pt-28 pb-16 md:pt-36 md:pb-24 lg:pt-40 lg:pb-28 bg-gradient-to-b from-white via-slate-50 to-slate-100/70 text-slate-900 overflow-hidden"
+      className="relative pt-28 pb-20 md:pt-36 md:pb-24 lg:pt-40 lg:pb-28 bg-gradient-to-b from-white via-slate-50 to-slate-100/70 text-slate-900 overflow-hidden"
     >
       {/* Soft Background Grid Accent */}
       <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#0B2545_1px,transparent_1px)] [background-size:24px_24px]"></div>
@@ -22,24 +22,24 @@ export const Hero: React.FC = () => {
         <div className="max-w-4xl mx-auto text-center space-y-6 sm:space-y-7">
           
           {/* Location & Established Pill */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-700 text-xs sm:text-sm font-medium shadow-2xs">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs sm:text-sm font-semibold shadow-2xs">
             <span className="flex h-2 w-2 rounded-full bg-emerald-500"></span>
             <span>Kaduna, Nigeria</span>
             <span className="text-slate-300">&bull;</span>
-            <span className="text-slate-600 font-semibold">Est. 2020</span>
+            <span className="text-slate-700">Est. 2020</span>
           </div>
 
           {/* Clear Plain Headline */}
           <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-950 leading-[1.15]">
             Delicious Snacks, Memorable Events,{' '}
-            <span className="text-[#0B2545] underline decoration-[#D4AF37] decoration-wavy decoration-2 underline-offset-8">
+            <span className="text-[#0B2545]">
               Farm Produce & Fresh Laundry.
             </span>
           </h1>
 
-          {/* Simple, Plain English Subtitle */}
+          {/* Short, Direct Subtitle */}
           <p className="text-base sm:text-lg lg:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-            King Shezy is a trusted business in Kaduna. We make crunchy plantain chips, host exciting events, supply fresh farm produce, and keep your clothes clean and pressed.
+            Kaduna’s trusted provider of crunchy plantain chips, memorable events, quality farm produce, and professional laundry care.
           </p>
 
           {/* Direct CTA Buttons */}
@@ -47,7 +47,7 @@ export const Hero: React.FC = () => {
             <a
               id="hero-explore-btn"
               href="#businesses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#D4AF37] hover:bg-[#C5A059] text-slate-950 font-bold px-7 py-3.5 rounded-xl shadow-sm transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#D4AF37] hover:bg-[#C5A059] text-slate-950 font-bold px-7 py-3.5 rounded-xl shadow-2xs transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
             >
               <span>See Our 4 Businesses</span>
               <ArrowDown className="w-4 h-4" />
@@ -58,108 +58,153 @@ export const Hero: React.FC = () => {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-3.5 rounded-xl shadow-sm transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-3.5 rounded-xl shadow-2xs transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
             >
               <WhatsAppIcon size={18} color="#FFFFFF" />
               <span>Chat on WhatsApp</span>
             </a>
           </div>
 
-          {/* Quick Trust Highlights */}
-          <div className="pt-2 flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs text-slate-500">
-            <div className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-              <span>Fast WhatsApp Replies</span>
+          {/* Clean, Prominent Trust Badges */}
+          <div className="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto text-left">
+            <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-emerald-50 text-emerald-700 shrink-0">
+                <CheckCircle2 className="w-4 h-4" />
+              </div>
+              <div>
+                <div className="text-xs font-bold text-slate-900">Fast Response</div>
+                <div className="text-[11px] text-slate-500">Quick WhatsApp help</div>
+              </div>
             </div>
-            <div className="flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-[#0B2545] shrink-0" />
-              <span>Registered Nigerian Business</span>
+
+            <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-blue-50 text-[#0B2545] shrink-0">
+                <ShieldCheck className="w-4 h-4" />
+              </div>
+              <div>
+                <div className="text-xs font-bold text-slate-900">Registered Enterprise</div>
+                <div className="text-[11px] text-slate-500">Official Nigerian company</div>
+              </div>
             </div>
-            <div className="flex items-center gap-1.5">
-              <MapPin className="w-4 h-4 text-amber-600 shrink-0" />
-              <span>Head Office in Kaduna</span>
+
+            <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-amber-50 text-amber-700 shrink-0">
+                <MapPin className="w-4 h-4" />
+              </div>
+              <div>
+                <div className="text-xs font-bold text-slate-900">Kaduna Head Office</div>
+                <div className="text-[11px] text-slate-500">Kabala West, Kaduna</div>
+              </div>
             </div>
           </div>
 
         </div>
 
-        {/* 4 Quick Business Visual Cards */}
-        <div className="mt-12 sm:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 max-w-5xl mx-auto">
+        {/* 4 Quick Business Visual Cards with Bold Numbers and High Contrast Labels */}
+        <div className="mt-14 sm:mt-18 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
           
           <a
             href="#businesses"
-            className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs hover:border-[#D4AF37] hover:shadow-sm transition-all text-left group block"
+            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-[#D4AF37] hover:shadow-xs transition-all text-left group block"
           >
-            <div className="w-10 h-10 rounded-xl bg-amber-50 border border-amber-100 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
-              <UtensilsCrossed className="w-5 h-5 text-amber-700" />
+            <div className="flex items-center justify-between mb-3">
+              <div className="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center">
+                <UtensilsCrossed className="w-5 h-5 text-amber-800" />
+              </div>
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-amber-100 text-amber-900">
+                01
+              </span>
             </div>
-            <div className="text-xs font-semibold text-amber-700 uppercase tracking-wide">01 &bull; Food & Snacks</div>
-            <div className="font-heading text-sm sm:text-base font-bold text-slate-900 mt-0.5 group-hover:text-[#0B2545] transition-colors">
+            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+              Food & Snacks
+            </div>
+            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
               King Shezy Chips
             </div>
-            <p className="text-xs text-slate-500 mt-1 line-clamp-2">
-              Crunchy sweet & salted plantain chips for retail & wholesale.
+            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+              Crunchy sweet and salted plantain chips for retail and wholesale.
             </p>
           </a>
 
           <a
             href="#businesses"
-            className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs hover:border-indigo-400 hover:shadow-sm transition-all text-left group block"
+            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-indigo-400 hover:shadow-xs transition-all text-left group block"
           >
-            <div className="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
-              <Music2 className="w-5 h-5 text-indigo-700" />
+            <div className="flex items-center justify-between mb-3">
+              <div className="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-center">
+                <Music2 className="w-5 h-5 text-indigo-800" />
+              </div>
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-900">
+                02
+              </span>
             </div>
-            <div className="text-xs font-semibold text-indigo-700 uppercase tracking-wide">02 &bull; Entertainment</div>
-            <div className="font-heading text-sm sm:text-base font-bold text-slate-900 mt-0.5 group-hover:text-[#0B2545] transition-colors">
+            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
               Events & Shows
             </div>
-            <p className="text-xs text-slate-500 mt-1 line-clamp-2">
-              All-White parties, concerts, sound production & talent bookings.
+            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
+              King Shezy Entertainment
+            </div>
+            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+              All-White parties, concerts, sound setup, and artist bookings.
             </p>
           </a>
 
           <a
             href="#businesses"
-            className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs hover:border-emerald-400 hover:shadow-sm transition-all text-left group block"
+            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-emerald-400 hover:shadow-xs transition-all text-left group block"
           >
-            <div className="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
-              <Sprout className="w-5 h-5 text-emerald-700" />
+            <div className="flex items-center justify-between mb-3">
+              <div className="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center">
+                <Sprout className="w-5 h-5 text-emerald-800" />
+              </div>
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-900">
+                03
+              </span>
             </div>
-            <div className="text-xs font-semibold text-emerald-700 uppercase tracking-wide">03 &bull; Agriculture</div>
-            <div className="font-heading text-sm sm:text-base font-bold text-slate-900 mt-0.5 group-hover:text-[#0B2545] transition-colors">
+            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+              Farm & Produce
+            </div>
+            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
               King Shezy Agro
             </div>
-            <p className="text-xs text-slate-500 mt-1 line-clamp-2">
-              Maize, grain supply, poultry, fish farming & produce delivery.
+            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+              Clean maize, grain supply, poultry, and fresh fish farming.
             </p>
           </a>
 
           <a
             href="#businesses"
-            className="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-2xs hover:border-cyan-400 hover:shadow-sm transition-all text-left group block"
+            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-400 hover:shadow-xs transition-all text-left group block"
           >
-            <div className="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-100 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
-              <Sparkles className="w-5 h-5 text-cyan-700" />
+            <div className="flex items-center justify-between mb-3">
+              <div className="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-200 flex items-center justify-center">
+                <Sparkles className="w-5 h-5 text-cyan-800" />
+              </div>
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-cyan-100 text-cyan-900">
+                04
+              </span>
             </div>
-            <div className="text-xs font-semibold text-cyan-700 uppercase tracking-wide">04 &bull; Garment Care</div>
-            <div className="font-heading text-sm sm:text-base font-bold text-slate-900 mt-0.5 group-hover:text-[#0B2545] transition-colors">
+            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+              Laundry & Care
+            </div>
+            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
               King Shezy Laundry
             </div>
-            <p className="text-xs text-slate-500 mt-1 line-clamp-2">
-              Clean washing, dry cleaning, pressing & doorstep pickup in Kaduna.
+            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+              Washing, dry cleaning, steam pressing, and home pickup in Kaduna.
             </p>
           </a>
 
         </div>
 
         {/* Clean, Simple Stats Bar */}
-        <div className="mt-12 sm:mt-16 pt-8 border-t border-slate-200 grid grid-cols-2 md:grid-cols-4 gap-6 text-center max-w-4xl mx-auto">
+        <div className="mt-14 sm:mt-18 pt-8 border-t border-slate-200 grid grid-cols-2 md:grid-cols-4 gap-6 text-center max-w-4xl mx-auto">
           {quickStats.map((stat, idx) => (
             <div key={idx} className="space-y-0.5">
               <div className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B2545]">
                 {stat.value}
               </div>
-              <div className="text-xs sm:text-sm font-semibold text-slate-800">
+              <div className="text-xs sm:text-sm font-bold text-slate-900">
                 {stat.label}
               </div>
               <div className="text-[11px] text-slate-500">
