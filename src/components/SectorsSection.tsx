@@ -1,84 +1,59 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { businessSectors, companyData } from '../data/companyData';
-import { BusinessSector } from '../types';
-import { MessageCircle, CheckCircle2, ChevronRight, UtensilsCrossed, Music2, Sprout, Sparkles, ExternalLink, ChevronDown, ChevronUp } from 'lucide-react';
+import { UtensilsCrossed, Music2, Sprout, Sparkles, CheckCircle2 } from 'lucide-react';
+import { WhatsAppIcon } from './BrandIcons';
 
 export const SectorsSection: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<string>('all');
-  const [expandedSectorId, setExpandedSectorId] = useState<string | null>(null);
-
   const getSectorIcon = (id: string) => {
     switch (id) {
       case 'food-beverages':
-        return <UtensilsCrossed className="w-5 h-5 text-amber-600" />;
+        return <UtensilsCrossed className="w-5 h-5 text-amber-700" />;
       case 'entertainment':
-        return <Music2 className="w-5 h-5 text-indigo-600" />;
+        return <Music2 className="w-5 h-5 text-indigo-700" />;
       case 'agro-solutions':
-        return <Sprout className="w-5 h-5 text-emerald-600" />;
+        return <Sprout className="w-5 h-5 text-emerald-700" />;
       case 'laundry-care':
-        return <Sparkles className="w-5 h-5 text-cyan-600" />;
+        return <Sparkles className="w-5 h-5 text-cyan-700" />;
       default:
-        return <Sparkles className="w-5 h-5 text-amber-500" />;
+        return <Sparkles className="w-5 h-5 text-amber-600" />;
     }
   };
 
-  const filteredSectors = activeTab === 'all' 
-    ? businessSectors 
-    : businessSectors.filter(s => s.id === activeTab);
-
-  const toggleExpand = (id: string) => {
-    setExpandedSectorId(prev => prev === id ? null : id);
+  const getActionLabel = (id: string) => {
+    switch (id) {
+      case 'food-beverages':
+        return 'Order Chips on WhatsApp';
+      case 'entertainment':
+        return 'Inquire Events & Shows';
+      case 'agro-solutions':
+        return 'Order Produce & Grains';
+      case 'laundry-care':
+        return 'Book Laundry Pickup';
+      default:
+        return 'Chat on WhatsApp';
+    }
   };
 
   return (
-    <section id="sectors" className="py-20 lg:py-28 bg-slate-50 relative border-y border-slate-200/80">
+    <section id="businesses" className="py-20 lg:py-24 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-[#0B2545] text-xs font-bold uppercase tracking-wider">
-            <span>Corporate Portfolio</span>
+        <div className="text-center max-w-2xl mx-auto space-y-3.5 mb-14">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-[#0B2545] text-xs font-bold uppercase tracking-wider">
+            <span>What We Do</span>
           </div>
-          <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Our Business Sectors
+          <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Our Four Businesses
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            Four specialized commercial pillars operating under one unified standard of operational excellence and reliability.
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+            Everything we do is designed to give you dependable quality, honest prices, and friendly service.
           </p>
-
-          {/* Quick Filter Tabs */}
-          <div className="flex flex-wrap items-center justify-center gap-2 pt-4">
-            <button
-              onClick={() => setActiveTab('all')}
-              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
-                activeTab === 'all'
-                  ? 'bg-[#0B2545] text-white shadow-sm'
-                  : 'bg-white text-slate-700 hover:bg-slate-200/80 border border-slate-200'
-              }`}
-            >
-              All 4 Sectors
-            </button>
-            {businessSectors.map((sector) => (
-              <button
-                key={sector.id}
-                onClick={() => setActiveTab(sector.id)}
-                className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
-                  activeTab === sector.id
-                    ? 'bg-[#0B2545] text-white shadow-sm'
-                    : 'bg-white text-slate-700 hover:bg-slate-200/80 border border-slate-200'
-                }`}
-              >
-                {getSectorIcon(sector.id)}
-                <span>{sector.shortName}</span>
-              </button>
-            ))}
-          </div>
         </div>
 
-        {/* Sectors Grid */}
+        {/* 4 Clean Business Cards */}
         <div className="grid md:grid-cols-2 gap-8 lg:gap-10">
-          {filteredSectors.map((sector) => {
-            const isExpanded = expandedSectorId === sector.id;
+          {businessSectors.map((sector) => {
             const whatsappUrl = `https://wa.me/${companyData.contact.whatsapp}?text=${encodeURIComponent(
               sector.whatsappMessage
             )}`;
@@ -86,30 +61,30 @@ export const SectorsSection: React.FC = () => {
             return (
               <div
                 key={sector.id}
-                id={`sector-card-${sector.id}`}
-                className="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden flex flex-col justify-between group"
+                id={`business-card-${sector.id}`}
+                className="bg-slate-50/70 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all flex flex-col justify-between overflow-hidden shadow-2xs group"
               >
-                {/* Top Image Showcase with Overlay Badge */}
+                {/* Visual Image Banner */}
                 <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100">
                   <img
                     src={sector.image}
                     alt={sector.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300"
                     referrerPolicy="no-referrer"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/20 to-transparent"></div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/20 to-transparent"></div>
                   
-                  {/* Badge */}
+                  {/* Category Pill */}
                   <div className="absolute top-4 left-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-slate-900 font-bold text-xs shadow-sm border border-white/40">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 text-slate-900 font-bold text-xs shadow-xs">
                       {getSectorIcon(sector.id)}
                       {sector.badge}
                     </span>
                   </div>
 
-                  {/* Title overlay at bottom of image */}
+                  {/* Title overlay */}
                   <div className="absolute bottom-4 left-4 right-4 text-white">
-                    <h3 className="font-heading text-lg sm:text-xl font-bold tracking-tight">
+                    <h3 className="font-heading text-xl sm:text-2xl font-bold tracking-tight">
                       {sector.name}
                     </h3>
                     <p className="text-xs text-amber-300 font-medium mt-0.5">
@@ -119,86 +94,42 @@ export const SectorsSection: React.FC = () => {
                 </div>
 
                 {/* Content Body */}
-                <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+                <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                   
                   {/* Description */}
                   <p className="text-slate-600 text-sm leading-relaxed">
                     {sector.description}
                   </p>
 
-                  {/* Key Offerings List */}
-                  <div className="space-y-2.5">
-                    <div className="text-xs font-extrabold uppercase tracking-wider text-slate-900 flex items-center justify-between">
-                      <span>Services & Products</span>
-                      <span className="text-[11px] font-semibold text-slate-500">
-                        {sector.productsAndServices.length} Offerings
-                      </span>
+                  {/* What We Offer List */}
+                  <div className="space-y-2">
+                    <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+                      What We Offer
                     </div>
-
                     <div className="grid sm:grid-cols-2 gap-2">
-                      {sector.productsAndServices.slice(0, 4).map((item, idx) => (
+                      {sector.productsAndServices.map((item, idx) => (
                         <div
                           key={idx}
-                          className="flex items-start gap-2 text-xs text-slate-700 bg-slate-50 p-2 rounded-lg border border-slate-100"
+                          className="flex items-center gap-2 text-xs text-slate-700 bg-white p-2.5 rounded-xl border border-slate-200/80"
                         >
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#D4AF37] shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                           <span className="font-medium">{item}</span>
                         </div>
                       ))}
                     </div>
-
-                    {/* Expandable details if sector has more than 4 items */}
-                    {sector.productsAndServices.length > 4 && (
-                      <div>
-                        {isExpanded && (
-                          <div className="grid sm:grid-cols-2 gap-2 mt-2 pt-2 border-t border-slate-100 animate-in fade-in duration-200">
-                            {sector.productsAndServices.slice(4).map((item, idx) => (
-                              <div
-                                key={idx}
-                                className="flex items-start gap-2 text-xs text-slate-700 bg-slate-50 p-2 rounded-lg border border-slate-100"
-                              >
-                                <CheckCircle2 className="w-3.5 h-3.5 text-[#D4AF37] shrink-0 mt-0.5" />
-                                <span className="font-medium">{item}</span>
-                              </div>
-                            ))}
-                          </div>
-                        )}
-
-                        <button
-                          onClick={() => toggleExpand(sector.id)}
-                          className="text-xs text-[#0B2545] font-bold hover:text-blue-700 mt-2 flex items-center gap-1 cursor-pointer"
-                        >
-                          {isExpanded ? (
-                            <>
-                              <span>Show less</span>
-                              <ChevronUp className="w-3.5 h-3.5" />
-                            </>
-                          ) : (
-                            <>
-                              <span>View all {sector.productsAndServices.length} offerings</span>
-                              <ChevronDown className="w-3.5 h-3.5" />
-                            </>
-                          )}
-                        </button>
-                      </div>
-                    )}
                   </div>
 
-                  {/* Operational Advantage Tags */}
-                  <div className="pt-3 border-t border-slate-100">
-                    <div className="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-2">
-                      Key Highlights
-                    </div>
-                    <div className="flex flex-wrap gap-1.5">
-                      {sector.keyFeatures.map((feat, fidx) => (
-                        <span
-                          key={fidx}
-                          className="inline-flex items-center text-[11px] px-2.5 py-1 rounded-md bg-blue-50/70 text-slate-800 font-medium border border-blue-100"
-                        >
-                          {feat}
-                        </span>
-                      ))}
-                    </div>
+                  {/* Direct Contact Button for this Business */}
+                  <div className="pt-3 border-t border-slate-200/80">
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 px-4 rounded-xl text-xs sm:text-sm transition-colors shadow-2xs"
+                    >
+                      <WhatsAppIcon size={16} color="#FFFFFF" />
+                      <span>{getActionLabel(sector.id)}</span>
+                    </a>
                   </div>
 
                 </div>
@@ -211,4 +142,5 @@ export const SectorsSection: React.FC = () => {
     </section>
   );
 };
+
 

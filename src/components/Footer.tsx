@@ -1,7 +1,7 @@
 import React from 'react';
 import { companyData } from '../data/companyData';
 import { Logo } from './Logo';
-import { Mail, MapPin, Phone, ArrowUp, ShieldCheck } from 'lucide-react';
+import { Mail, MapPin, Phone, ArrowUp } from 'lucide-react';
 import { WhatsAppIcon, TikTokIcon, InstagramIcon } from './BrandIcons';
 
 export const Footer: React.FC = () => {
@@ -10,133 +10,81 @@ export const Footer: React.FC = () => {
   };
 
   const whatsappUrl = `https://wa.me/${companyData.contact.whatsapp}?text=${encodeURIComponent(
-    'Hello King Shezy Global Nig Ltd, I would like to get in touch.'
+    'Hello King Shezy, I am reaching out from your website.'
   )}`;
 
   return (
-    <footer className="bg-slate-950 text-slate-300 border-t border-slate-800 relative overflow-hidden">
-      
-      {/* Top Accent Bar */}
-      <div className="bg-[#0B2545] border-b border-blue-900/60 py-6">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3 text-center sm:text-left">
-            <span className="p-2 rounded-lg bg-[#D4AF37] text-slate-950">
-              <ShieldCheck className="w-5 h-5" />
-            </span>
-            <div>
-              <div className="font-heading text-sm sm:text-base font-bold text-white">
-                Commercial Enterprise Solutions Across Nigeria
-              </div>
-              <div className="text-xs text-slate-300">
-                King Shezy Global Nig Ltd &bull; Kaduna Corporate Office
-              </div>
-            </div>
-          </div>
-
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#D4AF37] hover:bg-[#C5A059] text-slate-950 font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm shadow-md transition-all active:scale-95 shrink-0"
-          >
-            <WhatsAppIcon size={16} color="#0B2545" />
-            <span>Connect on WhatsApp</span>
-          </a>
-        </div>
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+    <footer className="bg-slate-950 text-slate-300 border-t border-slate-800 relative">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
           
           {/* Col 1: Brand Info */}
-          <div className="lg:col-span-4 space-y-5">
+          <div className="lg:col-span-5 space-y-4">
             <Logo variant="white" size="md" />
             
-            <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-              King Shezy Global Nig Ltd is an emerging Nigerian multi-sector corporate enterprise operating across FMCG food production, entertainment, agriculture, and commercial garment care under one unified standard of excellence.
+            <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-md">
+              King Shezy Global Nig Ltd is a trusted Nigerian business in Kaduna. We make quality chips, organize landmark events, supply farm produce, and provide professional laundry services.
             </p>
 
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-amber-300 text-xs font-semibold">
-              <span>Registered &bull; Kaduna, Nigeria &bull; Est. {companyData.established}</span>
+            <div className="text-xs text-slate-500">
+              GR 15 Tafoki Close, Kabala West, Kaduna &bull; Est. {companyData.established}
             </div>
           </div>
 
           {/* Col 2: Four Operating Arms */}
-          <div className="lg:col-span-3 space-y-4">
-            <h4 className="font-heading text-xs font-extrabold uppercase tracking-widest text-amber-300">
-              Business Sectors
+          <div className="lg:col-span-4 space-y-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-amber-300">
+              Our 4 Businesses
             </h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-400">
+            <ul className="space-y-2 text-xs sm:text-sm text-slate-400">
               <li>
-                <a href="#sectors" className="hover:text-white transition-colors">
-                  Food & Beverages &bull; King Shezy Chips
+                <a href="#businesses" className="hover:text-white transition-colors">
+                  King Shezy Chips &bull; Sweet & Salted Plantain Chips
                 </a>
               </li>
               <li>
-                <a href="#sectors" className="hover:text-white transition-colors">
-                  Entertainment &bull; All White Parties & Talent
+                <a href="#businesses" className="hover:text-white transition-colors">
+                  King Shezy Entertainment &bull; Events, Parties & Shows
                 </a>
               </li>
               <li>
-                <a href="#sectors" className="hover:text-white transition-colors">
-                  Agro Solutions &bull; GAP & Produce Supply
+                <a href="#businesses" className="hover:text-white transition-colors">
+                  King Shezy Agro &bull; Maize, Grains, Poultry & Fish
                 </a>
               </li>
               <li>
-                <a href="#sectors" className="hover:text-white transition-colors">
-                  Laundry & Care &bull; Garment Pickup & Press
+                <a href="#businesses" className="hover:text-white transition-colors">
+                  King Shezy Laundry &bull; Washing, Dry Cleaning & Pressing
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Col 3: Quick Links */}
-          <div className="lg:col-span-2 space-y-4">
-            <h4 className="font-heading text-xs font-extrabold uppercase tracking-widest text-amber-300">
-              Navigation
+          {/* Col 3: Contact & Social */}
+          <div className="lg:col-span-3 space-y-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-amber-300">
+              Contact Us
             </h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-400">
-              <li>
-                <a href="#hero" className="hover:text-white transition-colors">Home</a>
-              </li>
-              <li>
-                <a href="#about" className="hover:text-white transition-colors">About Us</a>
-              </li>
-              <li>
-                <a href="#sectors" className="hover:text-white transition-colors">Our Sectors</a>
-              </li>
-              <li>
-                <a href="#values" className="hover:text-white transition-colors">Core Values</a>
-              </li>
-              <li>
-                <a href="#contact" className="hover:text-white transition-colors">Contact</a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Col 4: Contact & Social */}
-          <div className="lg:col-span-3 space-y-4">
-            <h4 className="font-heading text-xs font-extrabold uppercase tracking-widest text-amber-300">
-              Corporate Office
-            </h4>
-            <div className="space-y-3 text-xs sm:text-sm text-slate-400">
-              <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#D4AF37] shrink-0 mt-0.5" />
-                <span>{companyData.location.address}, {companyData.location.city}, Nigeria</span>
+            <div className="space-y-2.5 text-xs sm:text-sm text-slate-400">
+              <div className="flex items-center gap-2">
+                <Phone className="w-4 h-4 text-amber-400 shrink-0" />
+                <a href={`tel:${companyData.contact.phone.replace(/\s+/g, '')}`} className="hover:text-white">
+                  {companyData.contact.phone}
+                </a>
               </div>
-              <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#D4AF37] shrink-0" />
-                <span>{companyData.contact.phone}</span>
-              </div>
-              <div className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#D4AF37] shrink-0" />
+              <div className="flex items-center gap-2">
+                <Mail className="w-4 h-4 text-amber-400 shrink-0" />
                 <a href={`mailto:${companyData.contact.email}`} className="hover:text-white break-all">
                   {companyData.contact.email}
                 </a>
               </div>
+              <div className="flex items-center gap-2">
+                <MapPin className="w-4 h-4 text-amber-400 shrink-0" />
+                <span>Kaduna State, Nigeria</span>
+              </div>
             </div>
 
-            <div className="pt-2 flex items-center gap-3">
+            <div className="pt-2 flex items-center gap-2.5">
               <a
                 href={companyData.social.instagram.url}
                 target="_blank"
@@ -170,9 +118,9 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom copyright & Back to top */}
-        <div className="mt-12 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div className="mt-10 pt-6 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            &copy; {new Date().getFullYear()} {companyData.registeredName}. All rights reserved. Registered in Nigeria.
+            &copy; {new Date().getFullYear()} {companyData.registeredName}. Kaduna, Nigeria.
           </p>
 
           <button
@@ -188,3 +136,4 @@ export const Footer: React.FC = () => {
     </footer>
   );
 };
+

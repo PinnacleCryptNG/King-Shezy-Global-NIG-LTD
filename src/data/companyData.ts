@@ -12,7 +12,7 @@ export const logoAsset = logoImg;
 export const companyData: CompanyInfo = {
   name: "KING SHEZY",
   registeredName: "KING SHEZY GLOBAL NIG LTD",
-  tagline: "Building Businesses. Delivering Everyday Value.",
+  tagline: "Quality Snacks, Events, Farm Produce & Laundry.",
   established: 2020,
   location: {
     address: "GR 15 Tafoki Close, Kabala West",
@@ -36,145 +36,140 @@ export const companyData: CompanyInfo = {
       url: "https://www.tiktok.com/@kingshezy_global_ltd",
     },
   },
-  mission: "To deliver superior everyday products and specialized services across key sectors by leveraging efficiency, local market intelligence, and uncompromised quality standards.",
-  vision: "To grow into a household brand and leading multi-industry enterprise across Nigeria, recognized for building resilient businesses that generate local opportunities and solve everyday consumer challenges.",
-  aboutStory: "King Shezy Global Limited is an emerging multi-sector Nigerian enterprise operating across fast-moving consumer goods (FMCG), creative entertainment, agribusiness, and commercial services. It functions as an umbrella corporate entity designed to build, scale, and manage specialized commercial arms under a single unified standard of operational excellence. The brand exists to transform everyday local needs—from snack consumption and garment care to event experiences and agricultural supply chains—into structured, dependable, and high-quality commercial services.",
-  brandStatement: "From everyday consumer products to agricultural solutions, entertainment, and professional garment care, King Shezy Global is building dependable businesses designed around real needs."
+  mission: "To provide quality everyday snacks, memorable events, fresh farm produce, and dependable laundry care at fair, honest prices.",
+  vision: "To be a household name across Kaduna and Nigeria, known for reliable service, good food, and honest business relationships.",
+  aboutStory: "King Shezy Global started in Kaduna in 2020 with a simple goal: provide dependable everyday services that families, shop owners, and businesses can count on. We run four specialized businesses under one roof — King Shezy Chips, King Shezy Entertainment, King Shezy Agro, and King Shezy Laundry. One call or WhatsApp message connects you directly with our team.",
+  brandStatement: "Whether you need tasty snacks for your store, tickets for our next event, farm grains in bulk, or clean clothes delivered to your doorstep, King Shezy has you covered."
 };
 
 export const businessSectors: BusinessSector[] = [
   {
     id: "food-beverages",
-    name: "KING SHEZY FOOD & BEVERAGES",
-    shortName: "Food & Beverages",
-    tagline: "Premium Packaged Snacks & FMCG Distribution",
-    description: "High-quality, freshly packaged snacks produced for retail distribution and daily consumer enjoyment with rich flavor and consistent standard.",
+    name: "King Shezy Chips",
+    shortName: "Snacks & Chips",
+    tagline: "Crispy Sweet & Salted Plantain Chips",
+    description: "Freshly made, crispy plantain and potato chips packaged for quick snacking, retail shops, and wholesale distributors across Nigeria.",
     image: chipsImg,
     accentColor: "from-amber-600 to-amber-700",
     badge: "King Shezy Chips",
     productsAndServices: [
-      "King Shezy Chips — Sweet Plantain Chips",
-      "King Shezy Chips — Salted Plantain Chips",
-      "Retail Supply & Supermarket Distribution",
-      "Bulk Wholesale Supply & Merchant Logistics"
+      "Sweet Plantain Chips (Retail & Wholesale)",
+      "Salted Plantain Chips (Crispy & Fresh)",
+      "Bulk Supply for Supermarkets & Corner Shops",
+      "Event & Party Pack Distribution"
     ],
     keyFeatures: [
-      "100% Selected Nigerian Plantains",
-      "Hygienic Moisture-Locked Packaging",
-      "Consistent Crunch & Rich Taste",
-      "Rapid Fulfillment for Retail Channels"
+      "100% Quality Nigerian Plantains",
+      "Sealed for Lasting Crunch",
+      "Wholesale & Retail Friendly",
+      "Fast Delivery to Retailers"
     ],
-    whatsappMessage: "Hello King Shezy Global, I am inquiring about King Shezy Chips and wholesale/retail snack supply."
+    whatsappMessage: "Hello King Shezy, I would like to order King Shezy Chips in bulk/retail."
   },
   {
     id: "entertainment",
-    name: "KING SHEZY ENTERTAINMENT",
-    shortName: "Entertainment",
-    tagline: "Vibrant Media, Events & Talent Development",
-    description: "A dynamic media and entertainment hub focused on organizing landmark local events, showcasing upcoming talent, and delivering high-energy community experiences.",
+    name: "King Shezy Entertainment",
+    shortName: "Events & Shows",
+    tagline: "Memorable Parties, Shows & Stage Production",
+    description: "Organizing popular community events, signature All-White parties, talent showcases, sound management, and artist bookings in Kaduna and beyond.",
     image: entertainmentImg,
     accentColor: "from-blue-600 to-indigo-700",
     badge: "Events & Media",
     productsAndServices: [
-      "Event Hosting & Production Management",
-      "Signature All White Parties",
-      "Talent Hunts & Grassroots Showcases",
-      "Artist & Talent Scouting & Management",
-      "Media Promotion & Brand Sponsorship Activation",
-      "Event Promotion & Publicity Campaigns"
+      "Signature All-White Parties & Concerts",
+      "Event Planning, Stage & Sound Setup",
+      "Talent Scouting & Youth Showcases",
+      "Artist Management & Show Bookings"
     ],
     keyFeatures: [
-      "Seamless Stage & Sound Production",
-      "Premier Crowd & Hospitality Management",
-      "Dedicated Artist Development Pipeline",
-      "Multi-Platform Social & Media Reach"
+      "Professional Sound & Lighting",
+      "Safe, Well-Organized Crowds",
+      "Grassroots Talent Support",
+      "Vibrant Brand Activations"
     ],
-    whatsappMessage: "Hello King Shezy Global, I would like to make an inquiry regarding King Shezy Entertainment events and talent management."
+    whatsappMessage: "Hello King Shezy, I want to inquire about upcoming events and bookings."
   },
   {
     id: "agro-solutions",
-    name: "KING SHEZY AGRO SOLUTIONS",
-    shortName: "Agro Solutions",
-    tagline: "Sustainable Farming, Staple Crops & Livestock",
-    description: "Practical agricultural solutions designed to support sustainable farming standards, improve crop yields, and supply clean produce across regional markets.",
+    name: "King Shezy Agro",
+    shortName: "Farm & Produce",
+    tagline: "Grains, Staple Crops, Poultry & Fish Farming",
+    description: "Supplying clean maize, grains, and farm produce directly from the farm to markets, plus poultry, fish farming, and practical farm management.",
     image: agroImg,
     accentColor: "from-emerald-600 to-green-700",
-    badge: "Agribusiness & GAP",
+    badge: "Agro & Farming",
     productsAndServices: [
-      "Farm Produce Sourcing & Distribution",
-      "Maize & High-Yield Staple Crops Supply",
-      "Good Agronomy Practices (GAP) Consultancy",
-      "Farm Plot Management & Land Preparation",
-      "Agro-Input & Soil Health Guidance",
-      "Crop Monitoring & Harvest Management",
-      "Poultry Farming & Egg/Meat Production",
-      "Commercial Fish Farming & Fingerlings Supply"
+      "Maize & Quality Staple Grains Supply",
+      "Direct Farm-to-Market Produce Delivery",
+      "Poultry Farming (Eggs & Broilers)",
+      "Fish Farming & Fingerlings Supply",
+      "Practical Farming & Soil Guidance"
     ],
     keyFeatures: [
-      "Direct Farm-to-Market Supply Chain",
-      "Scientific Agronomic Guidance",
-      "Clean, High-Quality Grains & Staples",
-      "Sustainable Yield Maximization"
+      "Clean, Well-Graded Grains",
+      "Direct Farm Prices",
+      "Healthy Poultry & Fish",
+      "Reliable Supply in Bulk"
     ],
-    whatsappMessage: "Hello King Shezy Global, I am reaching out regarding King Shezy Agro Solutions produce supply and agronomy consulting."
+    whatsappMessage: "Hello King Shezy, I am reaching out to buy farm produce/grains."
   },
   {
     id: "laundry-care",
-    name: "KING SHEZY LAUNDRY & CARE",
-    shortName: "Laundry & Care",
-    tagline: "Professional Garment Care & Doorstep Delivery",
-    description: "Reliable, fast-turnaround laundry and garment care tailored for busy executives, professionals, and households who demand spotless results.",
+    name: "King Shezy Laundry",
+    shortName: "Laundry & Cleaning",
+    tagline: "Fast Wash, Dry Cleaning & Home Pickup",
+    description: "Professional garment washing, dry cleaning, and crisp steam pressing with fast turnaround and home/office pickup across Kaduna.",
     image: laundryImg,
     accentColor: "from-cyan-600 to-blue-700",
-    badge: "Garment Care",
+    badge: "Laundry & Press",
     productsAndServices: [
-      "Standard Washing & Deep Cleansing",
-      "Specialized Dry Cleaning Services",
+      "Daily Clothes Wash & Fold",
+      "Professional Dry Cleaning",
       "Crisp Steam Pressing & Ironing",
-      "Scheduled Pickup & Doorstep Delivery",
-      "Special Garment Treatment & Stain Removal",
+      "Home & Office Pickup & Delivery",
       "Delicate Fabric & Traditional Wear Care"
     ],
     keyFeatures: [
-      "Gentle Eco-Friendly Fabric Detergents",
-      "Speedy 24-48 Hour Turnaround Options",
-      "Convenient Scheduled Home/Office Pickup",
-      "Strict Garment Inspection & Finish"
+      "Safe, Fabric-Friendly Detergents",
+      "Quick 24-48 Hour Turnaround",
+      "Convenient Doorstep Pickup",
+      "Spotless, Neat Packaging"
     ],
-    whatsappMessage: "Hello King Shezy Global, I want to book King Shezy Laundry & Care pickup/garment services."
+    whatsappMessage: "Hello King Shezy, I want to book a laundry pickup."
   }
 ];
 
 export const coreValues: CoreValue[] = [
   {
-    id: "excellence",
-    title: "Excellence",
-    description: "Consistency in output, whether in product packaging, event execution, or agricultural practices.",
+    id: "quality",
+    title: "Consistent Quality",
+    description: "Every pack of chips is crunchy, every grain is clean, and every washed shirt is spotless.",
     iconName: "Award"
   },
   {
-    id: "integrity",
-    title: "Integrity",
-    description: "Transparent dealing across business partnerships, retail distribution, and client services.",
+    id: "honesty",
+    title: "Honest & Fair Dealing",
+    description: "Clear prices, no hidden charges, and honest business relationships with all customers.",
     iconName: "ShieldCheck"
   },
   {
-    id: "innovation",
-    title: "Innovation",
-    description: "Adapting lean, modern execution models to maximize efficiency across our operational arms.",
+    id: "speed",
+    title: "Fast Response & Delivery",
+    description: "Quick replies on WhatsApp, reliable order fulfillment, and timely pickups.",
     iconName: "Lightbulb"
   },
   {
-    id: "customer-centricity",
-    title: "Customer Centricity",
-    description: "Prioritizing speed, affordability, and reliability for every consumer and partner interaction.",
+    id: "local-care",
+    title: "Customer-First Service",
+    description: "We treat every customer, whether buying a single pack of chips or truckloads of grain, with care.",
     iconName: "HeartHandshake"
   }
 ];
 
 export const quickStats = [
-  { label: "Established", value: "2020", helper: "Kaduna, Nigeria" },
-  { label: "Core Sectors", value: "4 Arms", helper: "Diversified Ecosystem" },
-  { label: "Standard", value: "100%", helper: "Quality Execution" },
-  { label: "Direct Support", value: "24/7", helper: "WhatsApp Response" }
+  { label: "Founded in Kaduna", value: "2020", helper: "Over 4 years of trust" },
+  { label: "Active Businesses", value: "4 Arms", helper: "Snacks, Events, Agro, Laundry" },
+  { label: "Customer Rating", value: "100%", helper: "Committed to quality" },
+  { label: "Fast Help", value: "Direct", helper: "Instant WhatsApp Chat" }
 ];
+
