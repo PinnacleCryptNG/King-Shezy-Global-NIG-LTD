@@ -1,0 +1,97 @@
+import React, { useState } from 'react';
+import { companyData } from '../data/companyData';
+import { X, Send } from 'lucide-react';
+import { WhatsAppIcon } from './BrandIcons';
+import { LogoEmblem } from './Logo';
+
+export const FloatingWhatsApp: React.FC = () => {
+  const [isOpen, setIsOpen] = useState(false);
+  const [quickText, setQuickText] = useState('');
+
+  const handleStartChat = (presetText?: string) => {
+    const textToSend = presetText || quickText || 'Hello King Shezy Global, I would like to make an inquiry.';
+    const url = `https://wa.me/${companyData.contact.whatsapp}?text=${encodeURIComponent(textToSend)}`;
+    window.open(url, '_blank', 'noopener,noreferrer');
+    setIsOpen(false);
+  };
+
+  return (
+    <div className="fixed bottom-5 right-5 z-40">
+      {/* Expanded Quick Chat Card */}
+      {isOpen && (
+        <div className="mb-3 w-80 sm:w-92 rounded-2xl bg-white shadow-2xl border border-slate-200 overflow-hidden animate-in fade-in slide-in-from-bottom-3 duration-200">
+          
+          {/* Header */}
+          <div className="bg-[#0B2545] p-4 text-white flex items-center justify-between border-b border-blue-900">
+            <div className="flex items-center gap-3">
+              <LogoEmblem size={32} variant="master" />
+              <div>
+                <div className="font-bold text-sm leading-tight">King Shezy Global</div>
+                <div className="text-[11px] text-slate-300">
+                  Kaduna Office Support
+                </div>
+              </div>
+            </div>
+            <button
+              onClick={() => setIsOpen(false)}
+              className="p-1.5 rounded-lg hover:bg-white/10 text-white/80 hover:text-white transition-colors cursor-pointer"
+              aria-label="Close chat window"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+
+          {/* Body */}
+          <div className="p-4 bg-slate-50 space-y-3">
+            <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-2xs text-xs text-slate-700 space-y-1">
+              <p className="font-semibold text-slate-900">
+                King Shezy Global Official Channel
+              </p>
+              <p>
+                Have a question regarding snacks, events, agriculture, or garment care? Connect directly with our team.
+              </p>
+            </div>
+
+            {/* Custom Input */}
+            <div className="flex gap-1.5 pt-1">
+              <input
+                type="text"
+                value={quickText}
+                onChange={(e) => setQuickText(e.target.value)}
+                placeholder="Type your inquiry..."
+                className="flex-1 px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0B2545]"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') handleStartChat();
+                }}
+              />
+              <button
+                onClick={() => handleStartChat()}
+                className="px-3 py-2 rounded-xl bg-[#0B2545] hover:bg-[#07192F] text-white transition-colors cursor-pointer shrink-0 flex items-center gap-1 text-xs font-bold"
+              >
+                <span>Send</span>
+                <Send className="w-3 h-3" />
+              </button>
+            </div>
+
+          </div>
+
+          <div className="px-4 py-2 bg-slate-100 border-t border-slate-200 text-[10px] text-center text-slate-500">
+            Direct WhatsApp (+234 901 131 4124)
+          </div>
+
+        </div>
+      )}
+
+      {/* Floating Trigger Button with Official Icon */}
+      <button
+        id="floating-whatsapp-btn"
+        onClick={() => setIsOpen(!isOpen)}
+        className="flex items-center justify-center p-3.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-full shadow-lg hover:shadow-xl transition-all active:scale-95 cursor-pointer border-2 border-white"
+        aria-label="Open WhatsApp conversation"
+        title="Chat on WhatsApp"
+      >
+        <WhatsAppIcon size={24} color="#FFFFFF" />
+      </button>
+    </div>
+  );
+};
