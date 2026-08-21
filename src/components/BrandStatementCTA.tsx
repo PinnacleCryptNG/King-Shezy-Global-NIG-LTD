@@ -9,10 +9,10 @@ export const BrandStatementCTA: React.FC = () => {
   )}`;
 
   return (
-    <section className="py-16 sm:py-20 bg-[#0B2545] text-white relative">
+    <section className="py-16 sm:py-20 bg-[#0A2540] text-white relative">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
         
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-semibold">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-[#F5A623] border border-[#E8A317]/30 text-xs font-semibold">
           <span>Kaduna, Nigeria</span>
         </div>
 
@@ -30,9 +30,9 @@ export const BrandStatementCTA: React.FC = () => {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#D4AF37] hover:bg-[#C5A059] text-slate-950 font-bold px-7 py-3.5 rounded-xl shadow-sm transition-all text-sm sm:text-base cursor-pointer active:scale-95"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#E8A317] hover:bg-[#F5A623] text-[#0A2540] font-bold px-7 py-3.5 rounded-xl shadow-sm transition-all text-sm sm:text-base cursor-pointer active:scale-95"
           >
-            <WhatsAppIcon size={18} color="#020617" />
+            <WhatsAppIcon size={18} color="#0A2540" />
             <span>Chat with King Shezy on WhatsApp</span>
           </a>
 
@@ -41,14 +41,14 @@ export const BrandStatementCTA: React.FC = () => {
             href={`tel:${companyData.contact.phone.replace(/\s+/g, '')}`}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/20 transition-all text-sm sm:text-base cursor-pointer"
           >
-            <PhoneCall className="w-4 h-4 text-amber-400" />
+            <PhoneCall className="w-4 h-4 text-[#E8A317]" />
             <span>Call {companyData.contact.phone}</span>
           </a>
         </div>
 
-        <div className="pt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400">
+        <div className="pt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-300/80">
           <div className="flex items-center gap-1.5">
-            <MapPin className="w-3.5 h-3.5 text-amber-400" />
+            <MapPin className="w-3.5 h-3.5 text-[#E8A317]" />
             <span>GR 15 Tafoki Close, Kabala West, Kaduna</span>
           </div>
           <span>&bull;</span>

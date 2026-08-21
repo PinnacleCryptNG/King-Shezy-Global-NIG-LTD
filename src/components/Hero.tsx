@@ -11,10 +11,10 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="hero"
-      className="relative pt-28 pb-20 md:pt-36 md:pb-24 lg:pt-40 lg:pb-28 bg-gradient-to-b from-white via-slate-50 to-slate-100/70 text-slate-900 overflow-hidden"
+      className="relative pt-28 pb-20 md:pt-36 md:pb-24 lg:pt-40 lg:pb-28 bg-[#FAF9F6] text-[#1C1A17] overflow-hidden"
     >
       {/* Soft Background Grid Accent */}
-      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#0B2545_1px,transparent_1px)] [background-size:24px_24px]"></div>
+      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#1C1A17_1px,transparent_1px)] [background-size:24px_24px]"></div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -22,23 +22,23 @@ export const Hero: React.FC = () => {
         <div className="max-w-4xl mx-auto text-center space-y-6 sm:space-y-7">
           
           {/* Location & Established Pill */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700 text-xs sm:text-sm font-semibold shadow-2xs">
-            <span className="flex h-2 w-2 rounded-full bg-emerald-500"></span>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#F0EFEA] text-[#1C1A17] text-xs sm:text-sm font-semibold shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)]">
+            <span className="flex h-2 w-2 rounded-full bg-[#2E8B57]"></span>
             <span>Kaduna, Nigeria</span>
-            <span className="text-slate-300">&bull;</span>
-            <span className="text-slate-700">Est. 2020</span>
+            <span className="text-[#6B6661]">&bull;</span>
+            <span className="text-[#1C1A17]">Est. 2020</span>
           </div>
 
           {/* Clear Plain Headline */}
-          <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-950 leading-[1.15]">
+          <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#0A2540] leading-[1.15]">
             Delicious Snacks, Memorable Events,{' '}
-            <span className="text-[#0B2545]">
+            <span className="text-[#0A2540]">
               Farm Produce & Fresh Laundry.
             </span>
           </h1>
 
           {/* Short, Direct Subtitle */}
-          <p className="text-base sm:text-lg lg:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
+          <p className="text-base sm:text-lg lg:text-xl text-[#6B6661] max-w-2xl mx-auto leading-relaxed font-normal">
             Kaduna’s trusted provider of crunchy plantain chips, memorable events, quality farm produce, and professional laundry care.
           </p>
 
@@ -47,10 +47,10 @@ export const Hero: React.FC = () => {
             <a
               id="hero-explore-btn"
               href="#businesses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#D4AF37] hover:bg-[#C5A059] text-slate-950 font-bold px-7 py-3.5 rounded-xl shadow-2xs transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#E8A317] hover:bg-[#F5A623] text-[#0A2540] font-bold px-7 py-3.5 rounded-xl shadow-2xs transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
             >
               <span>See Our 4 Businesses</span>
-              <ArrowDown className="w-4 h-4" />
+              <ArrowDown className="w-4 h-4 text-[#0A2540]" />
             </a>
 
             <a
@@ -58,7 +58,7 @@ export const Hero: React.FC = () => {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-3.5 rounded-xl shadow-2xs transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#2E8B57] hover:bg-[#247346] text-white font-bold px-7 py-3.5 rounded-xl shadow-2xs transition-all active:scale-95 text-sm sm:text-base cursor-pointer"
             >
               <WhatsAppIcon size={18} color="#FFFFFF" />
               <span>Chat on WhatsApp</span>
@@ -67,33 +67,33 @@ export const Hero: React.FC = () => {
 
           {/* Clean, Prominent Trust Badges */}
           <div className="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto text-left">
-            <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
-              <div className="p-2 rounded-lg bg-emerald-50 text-emerald-700 shrink-0">
+            <div className="p-3.5 rounded-xl bg-white border border-[#F0EFEA] shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)] flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-[#2E8B57]/10 text-[#2E8B57] shrink-0">
                 <CheckCircle2 className="w-4 h-4" />
               </div>
               <div>
-                <div className="text-xs font-bold text-slate-900">Fast Response</div>
-                <div className="text-[11px] text-slate-500">Quick WhatsApp help</div>
+                <div className="text-xs font-bold text-[#1C1A17]">Fast Response</div>
+                <div className="text-[11px] text-[#6B6661]">Quick WhatsApp help</div>
               </div>
             </div>
 
-            <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
-              <div className="p-2 rounded-lg bg-blue-50 text-[#0B2545] shrink-0">
+            <div className="p-3.5 rounded-xl bg-white border border-[#F0EFEA] shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)] flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-[#0A2540]/10 text-[#0A2540] shrink-0">
                 <ShieldCheck className="w-4 h-4" />
               </div>
               <div>
-                <div className="text-xs font-bold text-slate-900">Registered Enterprise</div>
-                <div className="text-[11px] text-slate-500">Official Nigerian company</div>
+                <div className="text-xs font-bold text-[#1C1A17]">Registered Enterprise</div>
+                <div className="text-[11px] text-[#6B6661]">Official Nigerian company</div>
               </div>
             </div>
 
-            <div className="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
-              <div className="p-2 rounded-lg bg-amber-50 text-amber-700 shrink-0">
+            <div className="p-3.5 rounded-xl bg-white border border-[#F0EFEA] shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)] flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-[#E8A317]/15 text-[#E8A317] shrink-0">
                 <MapPin className="w-4 h-4" />
               </div>
               <div>
-                <div className="text-xs font-bold text-slate-900">Kaduna Head Office</div>
-                <div className="text-[11px] text-slate-500">Kabala West, Kaduna</div>
+                <div className="text-xs font-bold text-[#1C1A17]">Kaduna Head Office</div>
+                <div className="text-[11px] text-[#6B6661]">Kabala West, Kaduna</div>
               </div>
             </div>
           </div>
@@ -105,92 +105,92 @@ export const Hero: React.FC = () => {
           
           <a
             href="#businesses"
-            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-[#D4AF37] hover:shadow-xs transition-all text-left group block"
+            className="p-5 rounded-xl bg-white border border-[#F0EFEA] shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)] hover:border-[#0A2540] hover:shadow-md transition-all text-left group block"
           >
             <div className="flex items-center justify-between mb-3">
-              <div className="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center">
-                <UtensilsCrossed className="w-5 h-5 text-amber-800" />
+              <div className="w-10 h-10 rounded-xl bg-[#E8A317]/15 border border-[#E8A317]/30 flex items-center justify-center">
+                <UtensilsCrossed className="w-5 h-5 text-[#E8A317]" />
               </div>
-              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-amber-100 text-amber-900">
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-[#E8A317]/20 text-[#0A2540]">
                 01
               </span>
             </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#6B6661]">
               Food & Snacks
             </div>
-            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
+            <div className="font-heading text-base font-bold text-[#0A2540] mt-1 group-hover:text-[#E8A317] transition-colors">
               King Shezy Chips
             </div>
-            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            <p className="text-xs text-[#6B6661] mt-1.5 leading-relaxed">
               Crunchy sweet and salted plantain chips for retail and wholesale.
             </p>
           </a>
 
           <a
             href="#businesses"
-            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-indigo-400 hover:shadow-xs transition-all text-left group block"
+            className="p-5 rounded-xl bg-white border border-[#F0EFEA] shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)] hover:border-[#0A2540] hover:shadow-md transition-all text-left group block"
           >
             <div className="flex items-center justify-between mb-3">
-              <div className="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-center">
-                <Music2 className="w-5 h-5 text-indigo-800" />
+              <div className="w-10 h-10 rounded-xl bg-[#0A2540]/10 border border-[#0A2540]/20 flex items-center justify-center">
+                <Music2 className="w-5 h-5 text-[#0A2540]" />
               </div>
-              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-900">
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-[#0A2540]/15 text-[#0A2540]">
                 02
               </span>
             </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#6B6661]">
               Events & Shows
             </div>
-            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
+            <div className="font-heading text-base font-bold text-[#0A2540] mt-1 group-hover:text-[#0A2540] transition-colors">
               King Shezy Entertainment
             </div>
-            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            <p className="text-xs text-[#6B6661] mt-1.5 leading-relaxed">
               All-White parties, concerts, sound setup, and artist bookings.
             </p>
           </a>
 
           <a
             href="#businesses"
-            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-emerald-400 hover:shadow-xs transition-all text-left group block"
+            className="p-5 rounded-xl bg-white border border-[#F0EFEA] shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)] hover:border-[#2E8B57] hover:shadow-md transition-all text-left group block"
           >
             <div className="flex items-center justify-between mb-3">
-              <div className="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center">
-                <Sprout className="w-5 h-5 text-emerald-800" />
+              <div className="w-10 h-10 rounded-xl bg-[#2E8B57]/15 border border-[#2E8B57]/30 flex items-center justify-center">
+                <Sprout className="w-5 h-5 text-[#2E8B57]" />
               </div>
-              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-900">
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-[#2E8B57]/20 text-[#0A2540]">
                 03
               </span>
             </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#6B6661]">
               Farm & Produce
             </div>
-            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
+            <div className="font-heading text-base font-bold text-[#0A2540] mt-1 group-hover:text-[#2E8B57] transition-colors">
               King Shezy Agro
             </div>
-            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            <p className="text-xs text-[#6B6661] mt-1.5 leading-relaxed">
               Clean maize, grain supply, poultry, and fresh fish farming.
             </p>
           </a>
 
           <a
             href="#businesses"
-            className="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-400 hover:shadow-xs transition-all text-left group block"
+            className="p-5 rounded-xl bg-white border border-[#F0EFEA] shadow-[0_4px_20px_-2px_rgba(28,26,23,0.03)] hover:border-[#2E8B57] hover:shadow-md transition-all text-left group block"
           >
             <div className="flex items-center justify-between mb-3">
-              <div className="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-200 flex items-center justify-center">
-                <Sparkles className="w-5 h-5 text-cyan-800" />
+              <div className="w-10 h-10 rounded-xl bg-[#3A9B6E]/15 border border-[#3A9B6E]/30 flex items-center justify-center">
+                <Sparkles className="w-5 h-5 text-[#2E8B57]" />
               </div>
-              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-cyan-100 text-cyan-900">
+              <span className="text-xs font-black px-2 py-0.5 rounded-md bg-[#3A9B6E]/20 text-[#0A2540]">
                 04
               </span>
             </div>
-            <div className="text-xs font-bold uppercase tracking-wider text-slate-800">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#6B6661]">
               Laundry & Care
             </div>
-            <div className="font-heading text-base font-bold text-slate-950 mt-1 group-hover:text-[#0B2545] transition-colors">
+            <div className="font-heading text-base font-bold text-[#0A2540] mt-1 group-hover:text-[#2E8B57] transition-colors">
               King Shezy Laundry
             </div>
-            <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            <p className="text-xs text-[#6B6661] mt-1.5 leading-relaxed">
               Washing, dry cleaning, steam pressing, and home pickup in Kaduna.
             </p>
           </a>
@@ -198,16 +198,16 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Clean, Simple Stats Bar */}
-        <div className="mt-14 sm:mt-18 pt-8 border-t border-slate-200 grid grid-cols-2 md:grid-cols-4 gap-6 text-center max-w-4xl mx-auto">
+        <div className="mt-14 sm:mt-18 pt-8 border-t border-[#F0EFEA] grid grid-cols-2 md:grid-cols-4 gap-6 text-center max-w-4xl mx-auto">
           {quickStats.map((stat, idx) => (
             <div key={idx} className="space-y-0.5">
-              <div className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B2545]">
+              <div className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0A2540]">
                 {stat.value}
               </div>
-              <div className="text-xs sm:text-sm font-bold text-slate-900">
+              <div className="text-xs sm:text-sm font-bold text-[#1C1A17]">
                 {stat.label}
               </div>
-              <div className="text-[11px] text-slate-500">
+              <div className="text-[11px] text-[#6B6661]">
                 {stat.helper}
               </div>
             </div>

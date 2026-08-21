@@ -12,7 +12,7 @@ import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col selection:bg-amber-400 selection:text-slate-900">
+    <div className="min-h-screen bg-[#FAF9F6] text-[#1C1A17] flex flex-col selection:bg-[#E8A317] selection:text-[#0A2540]">
       {/* 01 — Navigation Header */}
       <Navbar />
 

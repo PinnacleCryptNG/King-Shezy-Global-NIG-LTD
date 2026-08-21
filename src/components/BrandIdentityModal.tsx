@@ -134,11 +134,11 @@ export const BrandIdentityModal: React.FC<BrandIdentityModalProps> = ({ isOpen, 
         {/* Modal Header */}
         <div className="sticky top-0 bg-white/95 backdrop-blur-md px-6 py-5 border-b border-slate-200 flex items-center justify-between z-20">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-blue-50 text-[#0B2545]">
-              <Sparkles className="w-5 h-5 text-[#D4AF37]" />
+            <div className="p-2.5 rounded-xl bg-[#0A2540]/10 text-[#0A2540]">
+              <Sparkles className="w-5 h-5 text-[#E8A317]" />
             </div>
             <div>
-              <h3 className="font-heading text-lg sm:text-xl font-bold text-slate-900">
+              <h3 className="font-heading text-lg sm:text-xl font-bold text-[#0A2540]">
                 King Shezy Corporate Brand Identity Kit & PNG Exporter
               </h3>
               <p className="text-xs text-slate-500">
@@ -160,10 +160,10 @@ export const BrandIdentityModal: React.FC<BrandIdentityModalProps> = ({ isOpen, 
         <div className="p-6 sm:p-8 space-y-10">
           
           {/* Quick Bulk Download Callout */}
-          <div className="p-5 rounded-2xl bg-gradient-to-r from-[#0B2545] to-[#1E3A8A] text-white flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg border border-blue-900">
+          <div className="p-5 rounded-2xl bg-gradient-to-r from-[#0A2540] to-[#1B2A4A] text-white flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg border border-[#1B2A4A]">
             <div className="space-y-1 text-center sm:text-left">
               <div className="flex items-center gap-2 justify-center sm:justify-start">
-                <FileImage className="w-5 h-5 text-amber-400" />
+                <FileImage className="w-5 h-5 text-[#E8A317]" />
                 <span className="font-heading font-bold text-sm sm:text-base">Download All Logo Variations in PNG</span>
               </div>
               <p className="text-xs text-blue-100/80">
@@ -174,7 +174,7 @@ export const BrandIdentityModal: React.FC<BrandIdentityModalProps> = ({ isOpen, 
             <button
               onClick={handleDownloadAllPngs}
               disabled={bulkDownloading}
-              className="px-5 py-2.5 rounded-xl bg-[#D4AF37] hover:bg-[#c49f2e] text-[#0B2545] font-extrabold text-xs sm:text-sm transition-all shadow-md flex items-center gap-2 cursor-pointer disabled:opacity-50 whitespace-nowrap"
+              className="px-5 py-2.5 rounded-xl bg-[#E8A317] hover:bg-[#F5A623] text-[#0A2540] font-extrabold text-xs sm:text-sm transition-all shadow-md flex items-center gap-2 cursor-pointer disabled:opacity-50 whitespace-nowrap"
             >
               {bulkDownloading ? (
                 <>
