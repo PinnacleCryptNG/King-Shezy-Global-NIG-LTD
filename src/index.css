@@ -56,3 +56,8 @@ h1, h2, h3, h4, h5, h6, .font-heading {
 }
 
 
+
+/* iOS Safari zooms into form fields under 16px; keep them at 16px on phones and tablets */
+@media (max-width: 1024px) {
+  input, select, textarea { font-size: 16px !important; }
+}
